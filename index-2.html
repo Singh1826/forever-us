@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 7 Years ❤️</title>
+<style>
+body{margin:0;font-family:Segoe UI,sans-serif;background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffd6e7);color:#fff;overflow-x:hidden}
+.hero,.section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px;text-align:center}
+.card{background:rgba(255,255,255,.15);backdrop-filter:blur(12px);padding:35px;border-radius:24px;max-width:800px}
+button{padding:14px 28px;border:none;border-radius:30px;font-size:18px;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;width:100%;max-width:900px}
+.box{background:rgba(255,255,255,.15);padding:20px;border-radius:18px}
+#letter{display:none;max-width:800px}
+.heart{position:fixed;top:-20px;animation:fall linear;color:#fff}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+<section class="hero">
+<div class="card">
+<h1>❤️ Happy 7 Years, My Love ❤️</h1>
+<p>Seven beautiful years, countless memories, and my heart still chooses you every single day.</p>
+<button onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">Begin Our Story</button>
+</div>
+</section>
+
+<section id="story" class="section">
+<h2>Why You're My Favorite Person</h2>
+<div class="grid">
+<div class="box">😊 Your smile makes every day brighter.</div>
+<div class="box">💪 I'm proud of your hard work.</div>
+<div class="box">😂 You always make me laugh.</div>
+<div class="box">❤️ I love you simply because you're you.</div>
+</div>
+<br>
+<button onclick="showLetter()">Open My Heart 💌</button>
+
+<div id="letter">
+<h2>💌 A Message From My Heart</h2>
+<p style="font-size:20px;line-height:1.8">
+Mujhe chhod ke kabhi mat jana. ❤️<br><br>
+Aur please, kabhi aisa mat kehna ki tum mujhe chhod doge ya hum alag ho jayenge. Shayad tumhare liye woh sirf ek baat ho, lekin mere liye woh bahut gehra asar chhod jaati hai.<br><br>
+7 saal ho gaye hain humein saath. Itne saalon mein tum meri aadat hi nahi, meri duniya ban gaye ho. Har khushi mein tum ho, har dua mein tum ho, aur mere har kal mein bhi sirf tum hi ho. ❤️<br><br>
+Chahe kitni bhi mushkilein aayein, bas ek vaada karo ki hum kabhi ek doosre ka haath nahi chhodenge. Har problem ko saath milkar solve karenge, lekin ek doosre ko kabhi nahi chhodenge.<br><br>
+Main tumse bahut pyaar karti hoon. Aaj, kal aur hamesha. ❤️♾️
+</p>
+<h2>Will you keep loving me forever? ❤️</h2>
+<button onclick="alert('Yay! ❤️ I love you forever!')">YES ❤️</button>
+</div>
+</section>
+
+<script>
+function showLetter(){document.getElementById('letter').style.display='block';window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'});}
+setInterval(()=>{
+ let h=document.createElement('div');
+ h.className='heart';h.innerHTML='❤';
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(16+Math.random()*20)+'px';
+ h.style.animationDuration=(3+Math.random()*4)+'s';
+ document.body.appendChild(h);
+ setTimeout(()=>h.remove(),7000);
+},250);
+</script>
+</body></html>
